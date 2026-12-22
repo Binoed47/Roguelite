@@ -1,0 +1,1683 @@
+fileFormatVersion: 2
+guid: d0a47837bbf45e44b8f950670604fa46
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3706046567277089464
+    second: PondMoves_0
+  - first:
+      213: 5440541376715622992
+    second: PondMoves_1
+  - first:
+      213: 3795625578818777195
+    second: PondMoves_2
+  - first:
+      213: 5913601938052427855
+    second: PondMoves_3
+  - first:
+      213: 6603732031835639325
+    second: PondMoves_4
+  - first:
+      213: -8615615349725673775
+    second: PondMoves_5
+  - first:
+      213: -4138065707724984800
+    second: PondMoves_6
+  - first:
+      213: 2553478447121723326
+    second: PondMoves_7
+  - first:
+      213: 3501453526840092112
+    second: PondMoves_8
+  - first:
+      213: 6357973592003266409
+    second: PondMoves_9
+  - first:
+      213: -2853396581806132119
+    second: PondMoves_10
+  - first:
+      213: 895477050279021232
+    second: PondMoves_11
+  - first:
+      213: -2244451629362926412
+    second: PondMoves_12
+  - first:
+      213: 6977882908459246731
+    second: PondMoves_13
+  - first:
+      213: -2296598823874302174
+    second: PondMoves_14
+  - first:
+      213: 7100078487219061793
+    second: PondMoves_15
+  - first:
+      213: 2529417104433630663
+    second: PondMoves_16
+  - first:
+      213: -2903942601454415386
+    second: PondMoves_17
+  - first:
+      213: -7360940131285299750
+    second: PondMoves_18
+  - first:
+      213: -5973425447296890268
+    second: PondMoves_19
+  - first:
+      213: -3931399486442674230
+    second: PondMoves_20
+  - first:
+      213: 997700348377735408
+    second: PondMoves_21
+  - first:
+      213: 1971451244849933264
+    second: PondMoves_22
+  - first:
+      213: -731156241081993834
+    second: PondMoves_23
+  - first:
+      213: -972993941244586369
+    second: PondMoves_24
+  - first:
+      213: -2721179064303615272
+    second: PondMoves_25
+  - first:
+      213: 4363486972043751567
+    second: PondMoves_26
+  - first:
+      213: 4117036392322255283
+    second: PondMoves_27
+  - first:
+      213: 4095908412142943393
+    second: PondMoves_28
+  - first:
+      213: -2727598229713206278
+    second: PondMoves_29
+  - first:
+      213: 8564528029320549817
+    second: PondMoves_30
+  - first:
+      213: 622410990934396427
+    second: PondMoves_31
+  - first:
+      213: 4269739902559975980
+    second: PondMoves_32
+  - first:
+      213: 8261679015805747044
+    second: PondMoves_33
+  - first:
+      213: 497789114832544770
+    second: PondMoves_34
+  - first:
+      213: 2443221195199732465
+    second: PondMoves_35
+  - first:
+      213: -5484992766053782641
+    second: PondMoves_36
+  - first:
+      213: 8399389371988751698
+    second: PondMoves_37
+  - first:
+      213: -3244238086323662238
+    second: PondMoves_38
+  - first:
+      213: 3891429155987258479
+    second: PondMoves_39
+  - first:
+      213: -308899089186631916
+    second: PondMoves_40
+  - first:
+      213: 7715292506543758208
+    second: PondMoves_41
+  - first:
+      213: -1128918235745392784
+    second: PondMoves_42
+  - first:
+      213: -4770961904114187064
+    second: PondMoves_43
+  - first:
+      213: -7573310676177626315
+    second: PondMoves_44
+  - first:
+      213: -1609615296570252460
+    second: PondMoves_45
+  - first:
+      213: -1209775915882281935
+    second: PondMoves_46
+  - first:
+      213: -6509817772785430304
+    second: PondMoves_47
+  - first:
+      213: 8756976240185142038
+    second: PondMoves_48
+  - first:
+      213: -3336703485162931166
+    second: PondMoves_49
+  - first:
+      213: -2684119116856864243
+    second: PondMoves_50
+  - first:
+      213: 1481917911167865280
+    second: PondMoves_51
+  - first:
+      213: 1132784221961216797
+    second: PondMoves_52
+  - first:
+      213: -4486057951344179400
+    second: PondMoves_53
+  - first:
+      213: 6591722871176780890
+    second: PondMoves_54
+  - first:
+      213: 4693478982338113496
+    second: PondMoves_55
+  - first:
+      213: 7129615530795752077
+    second: PondMoves_56
+  - first:
+      213: -3499726947065597477
+    second: PondMoves_57
+  - first:
+      213: 5515023099036441555
+    second: PondMoves_58
+  - first:
+      213: -7638256777542783144
+    second: PondMoves_59
+  - first:
+      213: -2169463378322148032
+    second: PondMoves_60
+  - first:
+      213: 2656362344485449745
+    second: PondMoves_61
+  - first:
+      213: -380905633751883161
+    second: PondMoves_62
+  - first:
+      213: 7695946537470568474
+    second: PondMoves_63
+  - first:
+      213: -3628602552630410279
+    second: PondMoves_64
+  - first:
+      213: -7653776836691232229
+    second: PondMoves_65
+  - first:
+      213: -5530335971966365118
+    second: PondMoves_66
+  - first:
+      213: 6762758463013222435
+    second: PondMoves_67
+  - first:
+      213: 6514919945804589668
+    second: PondMoves_68
+  - first:
+      213: -2645203494951399320
+    second: PondMoves_69
+  - first:
+      213: -2299018155002437928
+    second: PondMoves_70
+  - first:
+      213: 3940520986199652542
+    second: PondMoves_71
+  - first:
+      213: 111395795954614499
+    second: PondMoves_72
+  - first:
+      213: -664097274274853255
+    second: PondMoves_73
+  - first:
+      213: 1631750447857133685
+    second: PondMoves_74
+  - first:
+      213: -4359205733898676915
+    second: PondMoves_75
+  - first:
+      213: -2788916275946647588
+    second: PondMoves_76
+  - first:
+      213: 6269583524010096583
+    second: PondMoves_77
+  - first:
+      213: -8897152170062632511
+    second: PondMoves_78
+  - first:
+      213: -4841336243453525319
+    second: PondMoves_79
+  - first:
+      213: 4885560344496525442
+    second: PondMoves_80
+  - first:
+      213: -7919564414328182904
+    second: PondMoves_81
+  - first:
+      213: -7199889440862038329
+    second: PondMoves_82
+  - first:
+      213: 3637316188922042208
+    second: PondMoves_83
+  - first:
+      213: 9033391786529530293
+    second: PondMoves_84
+  - first:
+      213: -7855795812829915838
+    second: PondMoves_85
+  - first:
+      213: 4258274786058616533
+    second: PondMoves_86
+  - first:
+      213: -5062063615306897122
+    second: PondMoves_87
+  - first:
+      213: -1988839333777243474
+    second: PondMoves_88
+  - first:
+      213: 128463657723299547
+    second: PondMoves_89
+  - first:
+      213: 2043808081071606324
+    second: PondMoves_90
+  - first:
+      213: 663366987276166908
+    second: PondMoves_91
+  - first:
+      213: 3331103020242020066
+    second: PondMoves_92
+  - first:
+      213: -5436609553951310574
+    second: PondMoves_93
+  - first:
+      213: 3802688072452085057
+    second: PondMoves_94
+  - first:
+      213: 6404761727447733531
+    second: PondMoves_95
+  - first:
+      213: -7368132564506110861
+    second: PondMoves_96
+  - first:
+      213: -7919130047718835412
+    second: PondMoves_97
+  - first:
+      213: 5625885097513707020
+    second: PondMoves_98
+  - first:
+      213: 2500967091660449750
+    second: PondMoves_99
+  - first:
+      213: -7551347337702030326
+    second: PondMoves_100
+  - first:
+      213: -6044989933121423234
+    second: PondMoves_101
+  - first:
+      213: -4274206854326106490
+    second: PondMoves_102
+  - first:
+      213: -6190512669671236046
+    second: PondMoves_103
+  - first:
+      213: -336281447966480549
+    second: PondMoves_104
+  - first:
+      213: -967324581021091484
+    second: PondMoves_105
+  - first:
+      213: -2093407049866874897
+    second: PondMoves_106
+  - first:
+      213: 2779315222397967697
+    second: PondMoves_107
+  - first:
+      213: -8060439483934058318
+    second: PondMoves_108
+  - first:
+      213: 7774768170205871065
+    second: PondMoves_109
+  - first:
+      213: -6256061194092603145
+    second: PondMoves_110
+  - first:
+      213: 3332493537109309665
+    second: PondMoves_111
+  - first:
+      213: -4486233343516146302
+    second: PondMoves_112
+  - first:
+      213: -5717669338708071673
+    second: PondMoves_113
+  - first:
+      213: -833393162647012351
+    second: PondMoves_114
+  - first:
+      213: -4622045576907203515
+    second: PondMoves_115
+  - first:
+      213: 4789198700361051701
+    second: PondMoves_116
+  - first:
+      213: -228075371473781680
+    second: PondMoves_117
+  - first:
+      213: -3861049086883537152
+    second: PondMoves_118
+  - first:
+      213: 5331100790793511336
+    second: PondMoves_119
+  - first:
+      213: 8640554178756766464
+    second: PondMoves_120
+  - first:
+      213: -3114322125790031925
+    second: PondMoves_121
+  - first:
+      213: 6009003788010404348
+    second: PondMoves_122
+  - first:
+      213: 8206791349856076951
+    second: PondMoves_123
+  - first:
+      213: -5321033618702920311
+    second: PondMoves_124
+  - first:
+      213: 370081587903809992
+    second: PondMoves_125
+  - first:
+      213: -6905255003045333321
+    second: PondMoves_126
+  - first:
+      213: 2114430996389009120
+    second: PondMoves_127
+  - first:
+      213: -7744663126362654869
+    second: PondMoves_128
+  - first:
+      213: 6956235596942246353
+    second: PondMoves_129
+  - first:
+      213: -3237091249655195369
+    second: PondMoves_130
+  - first:
+      213: -734035176978349393
+    second: PondMoves_131
+  - first:
+      213: 2842230584930213186
+    second: PondMoves_132
+  - first:
+      213: -8184002385041112847
+    second: PondMoves_133
+  - first:
+      213: 2364140431278445066
+    second: PondMoves_134
+  - first:
+      213: -2280919050759714872
+    second: PondMoves_135
+  - first:
+      213: -396787238967007421
+    second: PondMoves_136
+  - first:
+      213: 3416908933334904000
+    second: PondMoves_137
+  - first:
+      213: 8416947244911109135
+    second: PondMoves_138
+  - first:
+      213: 3745015058425850262
+    second: PondMoves_139
+  - first:
+      213: -89566575595653534
+    second: PondMoves_140
+  - first:
+      213: 3658410992803246462
+    second: PondMoves_141
+  - first:
+      213: -1421033520223807483
+    second: PondMoves_142
+  - first:
+      213: 4803768482958890742
+    second: PondMoves_143
+  - first:
+      213: -2239657261551600888
+    second: PondMoves_144
+  - first:
+      213: 2796639620487919809
+    second: PondMoves_145
+  - first:
+      213: -7303431387813505594
+    second: PondMoves_146
+  - first:
+      213: -6184300567887338024
+    second: PondMoves_147
+  - first:
+      213: 4381698311177351253
+    second: PondMoves_148
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 24
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pond_West_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 780
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa02687c2aef4554cad886acb82fc47c
+      internalID: 893562726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 780
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 998f9e10dc65cf247bde3c0830774c25
+      internalID: 213078096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 780
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bf177944b809f343bf3fc871d2a1d1e
+      internalID: 1063497361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 780
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 457f8ede868524448b86aae3a79f2bab
+      internalID: 444914894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 780
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abf937e1d488eda4888c27422e0269a8
+      internalID: -1336589411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 780
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a367f28d16791994fabe40f79ce767ee
+      internalID: -830517583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 780
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c673a0ab99a48946963ac184b1b2431
+      internalID: -1848195323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 780
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 148840b78efbc1a4aa647934dafdf1eb
+      internalID: -879343774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d151f20c04aae2a42ad0a72cc593cbb3
+      internalID: 988240711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_9
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 624
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6902a17ff6fb1d541be9d40ff524a1de
+      internalID: -2081842493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_10
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 624
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7b2ba28ed4c03e4bbbe5216abceb632
+      internalID: 2086077296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_11
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 624
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47275aa938f9a2047b654d51d1939d75
+      internalID: 1155050625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_12
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 624
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 941dbc7eeae9e5747bb2ff76fe3faf04
+      internalID: 62661927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_13
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 624
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71dd9e040905c6e43975c016a35725bf
+      internalID: -1189513018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_14
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 624
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f65f12994c92d7e4d9e8c977bc515b84
+      internalID: 586293413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_15
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 624
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5e66690d7266524a9b9be362dc70800
+      internalID: -411862222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 468
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef638e3b857c22e4c8306690aaf4cf56
+      internalID: 1871736200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_17
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 468
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 206bdf428ba14974bbe11e662d9e798d
+      internalID: 1553536479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_18
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 468
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c29bc284f397f9b45bac8b8fdaea18f4
+      internalID: 704761671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_19
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 468
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5294e9286382a964aabe7700ba9d51c8
+      internalID: 294456934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_20
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 468
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31b16f07099cc024bb7685b690ee064e
+      internalID: -1964631927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_21
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 468
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d71a121300d1ed345837ad00172bd5af
+      internalID: 440366705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_22
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 468
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 551412ee8fd071e4a826d98a20758187
+      internalID: 2065487121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_West_23
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 468
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a9e5882801d17440ac5f130724807f0
+      internalID: 1462591210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50c74d73071810a49ac30e64947b3ece
+      internalID: -1151238259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 312
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa8b307e5a7a72c41b4a2cd115ee387d
+      internalID: -748544973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 312
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a0fc9090481ef34eb099a8f9713032c
+      internalID: -658976754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 312
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 875856f4b5e9bb84584aabd7626d540a
+      internalID: -252738084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 312
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1b030a2314c744499d92d56f02c5247
+      internalID: 1267756519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 312
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91cebb9c0da88a4439c6da52933d3944
+      internalID: -89906141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 312
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 317444718328ec14291f61bf6f37de9f
+      internalID: 33710251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 312
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 167224594de9ed14089091d24e83a46e
+      internalID: -274703291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 156
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bf2be7cfa22020419bbe5f1bce1fc18
+      internalID: -1354451202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_9
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 156
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35ee08954ec70fd49852ec90f8357f9b
+      internalID: 467347625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_10
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 156
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86e454597402e014b80efd28967e4467
+      internalID: 1122023233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_11
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 156
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 338de188e558db64387cab9eaa6d6e9a
+      internalID: -1237589868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_12
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 156
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 359f5541582650c47baf4cab6fd7559e
+      internalID: 1999582575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_13
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 156
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90ecdff9a0a54b64f8df8647e78273c6
+      internalID: 1093150642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_14
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 156
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc85982d8b27ac84f8c7cb3badff469d
+      internalID: -262614992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_15
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 156
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d5e4dbbddc628a42beb8f3c1e596bcd
+      internalID: 1517914609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85772ddc900d1fd43a67a101fe2d7314
+      internalID: -175437847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_17
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caecad45f22b1a343b71c48b6692335b
+      internalID: 1369551378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_18
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3ce9973d039d3149863406b8a0b8279
+      internalID: -386637489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_19
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fe4d976663aa34428faf3654d7c3e4f
+      internalID: -697196040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_20
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d86ddf0b7edbab4d9f9bc32e66f969a
+      internalID: 448410717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_21
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2f00f669eb5ead4d92b5d1a4cd3bb8a
+      internalID: -559734605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_22
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62a45e3b12c2a8f47b4b7897d5951297
+      internalID: -2025725575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_East_23
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 156
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5483bceb29c7da644a81732d454f63cb
+      internalID: -1881390365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6a168f6046ed5dc4f8bc8f008aa544ca
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pond_East_0: -1151238259
+      Pond_East_1: -748544973
+      Pond_East_10: 1122023233
+      Pond_East_11: -1237589868
+      Pond_East_12: 1999582575
+      Pond_East_13: 1093150642
+      Pond_East_14: -262614992
+      Pond_East_15: 1517914609
+      Pond_East_16: -175437847
+      Pond_East_17: 1369551378
+      Pond_East_18: -386637489
+      Pond_East_19: -697196040
+      Pond_East_2: -658976754
+      Pond_East_20: 448410717
+      Pond_East_21: -559734605
+      Pond_East_22: -2025725575
+      Pond_East_23: -1881390365
+      Pond_East_3: -252738084
+      Pond_East_4: 1267756519
+      Pond_East_5: -89906141
+      Pond_East_6: 33710251
+      Pond_East_7: -274703291
+      Pond_East_8: -1354451202
+      Pond_East_9: 467347625
+      Pond_West_0: 893562726
+      Pond_West_1: 213078096
+      Pond_West_10: 2086077296
+      Pond_West_11: 1155050625
+      Pond_West_12: 62661927
+      Pond_West_13: -1189513018
+      Pond_West_14: 586293413
+      Pond_West_15: -411862222
+      Pond_West_16: 1871736200
+      Pond_West_17: 1553536479
+      Pond_West_18: 704761671
+      Pond_West_19: 294456934
+      Pond_West_2: 1063497361
+      Pond_West_20: -1964631927
+      Pond_West_21: 440366705
+      Pond_West_22: 2065487121
+      Pond_West_23: 1462591210
+      Pond_West_3: 444914894
+      Pond_West_4: -1336589411
+      Pond_West_5: -830517583
+      Pond_West_6: -1848195323
+      Pond_West_7: -879343774
+      Pond_West_8: 988240711
+      Pond_West_9: -2081842493
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -10,12 +10,14 @@ public class Weapon : MonoBehaviour
 
     Camera cam;
     SpriteRenderer gun;
+    SpriteRenderer body;
     bool canShoot = true;
 
     void Awake()
     {
         cam = Camera.main;
         gun = GetComponent<SpriteRenderer>();
+        body = transform.parent.GetComponent<SpriteRenderer>();
     }
 
     void Update()
@@ -28,6 +30,7 @@ public class Weapon : MonoBehaviour
         Vector2 aim = cursor - (Vector2)transform.position;
         float angle = Mathf.Atan2(aim.y, aim.x) * Mathf.Rad2Deg;
         transform.rotation = Quaternion.Euler(0, 0, angle);
+        body.flipX = aim.x < 0;
         gun.flipY = aim.x < 0;
         gun.sortingOrder = 2;
         if (aim.y > Mathf.Abs(aim.x))

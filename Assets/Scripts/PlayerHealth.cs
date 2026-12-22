@@ -11,6 +11,7 @@ public class PlayerHealth : MonoBehaviour
 
     [SerializeField] int hp;
     [SerializeField] int shield;
+    Animator anim;
     Coroutine regen;
 
     public delegate void StatsHandler(int hp, int maxHp, int shield, int maxShield);
@@ -19,6 +20,7 @@ public class PlayerHealth : MonoBehaviour
 
     void Awake()
     {
+        anim = GetComponent<Animator>();
         hp = maxHp;
         shield = maxShield;
     }
@@ -51,6 +53,7 @@ public class PlayerHealth : MonoBehaviour
             return;
         }
 
+        anim.SetTrigger("Hit");
         regen = StartCoroutine(RegenShield());
     }
 
