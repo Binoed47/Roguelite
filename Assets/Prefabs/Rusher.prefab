@@ -195,7 +195,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e74fb51a5769ea44d884dcc41d5c3637, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  hp: 2
+  hp: 6
+  flashMaterial: {fileID: 2100000, guid: 790fef84db5028e489178e3de8ab203b, type: 2}
+  deathBurst: {fileID: 2254659475489380543, guid: 8b5bcc89825553348918f45740f079b5, type: 3}
+  blood: {fileID: 1358317398051935399, guid: 06af51c1426521543a2f89694e5040d3, type: 3}
 --- !u!114 &8480763419153211542
 MonoBehaviour:
   m_ObjectHideFlags: 0

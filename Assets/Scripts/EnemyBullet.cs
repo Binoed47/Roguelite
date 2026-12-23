@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class EnemyBullet : MonoBehaviour
 {
+    [SerializeField] ParticleSystem impact;
     [SerializeField] float speed = 3.6f;
     [SerializeField] int damage = 1;
 
@@ -14,13 +15,13 @@ public class EnemyBullet : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.isTrigger || other.GetComponent<EnemyHealth>() != null)
+        if (other.isTrigger || other.TryGetComponent<EnemyHealth>(out _))
             return;
 
-        PlayerHealth player = other.GetComponent<PlayerHealth>();
-        if (player != null)
+        if (other.TryGetComponent(out PlayerHealth player))
             player.TakeDamage(damage);
 
+        Instantiate(impact, transform.position, transform.rotation);
         Destroy(gameObject);
     }
 }

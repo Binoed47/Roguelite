@@ -11,7 +11,6 @@ public class MeleeEnemy : MonoBehaviour
     Rigidbody2D rb;
     Animator anim;
     PlayerHealth player;
-    PlayerMovement movement;
     EnemyHealth health;
     float nextAttack;
 
@@ -21,7 +20,6 @@ public class MeleeEnemy : MonoBehaviour
         health = GetComponent<EnemyHealth>();
         anim = GetComponent<Animator>();
         player = FindAnyObjectByType<PlayerHealth>();
-        movement = player.GetComponent<PlayerMovement>();
     }
 
     void FixedUpdate()
@@ -47,7 +45,6 @@ public class MeleeEnemy : MonoBehaviour
         anim.SetBool("Running", false);
         rb.linearVelocity = Vector2.zero;
         nextAttack = Time.time + attackDelay;
-        movement.KnockBack(dir.normalized, knockback);
-        player.TakeDamage(damage);
+        player.TakeDamage(damage, dir.normalized * knockback);
     }
 }

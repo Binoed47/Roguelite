@@ -13,27 +13,53 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField] int shield;
     Animator anim;
     Coroutine regen;
+    PlayerMovement movement;
+    float nextHit;
+    Transform cam;
+    Vector3 cameraHome;
 
-    public delegate void StatsHandler(int hp, int maxHp, int shield, int maxShield);
-    public event StatsHandler StatsChanged;
+    public event Action<int, int, int, int> StatsChanged;
     public event Action Died;
 
     void Awake()
     {
+        cam = Camera.main.transform;
+        cameraHome = cam.localPosition;
         anim = GetComponent<Animator>();
-        hp = maxHp;
-        shield = maxShield;
+        movement = GetComponent<PlayerMovement>();
     }
 
-    void Start()
+    public void Rest()
     {
+        StopAllCoroutines();
+        ResetCamera();
+        regen = null;
+        nextHit = 0;
+        hp = maxHp;
+        shield = maxShield;
+        gameObject.SetActive(true);
+        movement.ResetPosition();
         SendStats();
+    }
+
+    public void FasterRegen()
+    {
+        regenDelay *= 0.8f;
     }
 
     public void TakeDamage(int damage)
     {
-        if (damage <= 0 || hp <= 0)
+        TakeDamage(damage, Vector2.zero);
+    }
+
+    public void TakeDamage(int damage, Vector2 push)
+    {
+        if (damage <= 0 || hp <= 0 || Time.time < nextHit)
             return;
+
+        nextHit = Time.time + 0.35f;
+        if (push != Vector2.zero)
+            movement.KnockBack(push);
 
         if (regen != null)
             StopCoroutine(regen);
@@ -46,15 +72,40 @@ public class PlayerHealth : MonoBehaviour
 
         if (hp == 0)
         {
-            if (Died != null)
-                Died();
+            Died?.Invoke();
 
             gameObject.SetActive(false);
             return;
         }
 
         anim.SetTrigger("Hit");
+        StartCoroutine(ShakeCamera());
         regen = StartCoroutine(RegenShield());
+    }
+
+    IEnumerator ShakeCamera()
+    {
+        float duration = 0.14f;
+        float left = duration;
+        while (left > 0 && Time.timeScale > 0)
+        {
+            Vector2 offset = UnityEngine.Random.insideUnitCircle * (0.09f * left / duration);
+            cam.localPosition = cameraHome + (Vector3)offset;
+            left -= Time.deltaTime;
+            yield return null;
+        }
+        ResetCamera();
+    }
+
+    void ResetCamera()
+    {
+        if (cam != null)
+            cam.localPosition = cameraHome;
+    }
+
+    void OnDisable()
+    {
+        ResetCamera();
     }
 
     IEnumerator RegenShield()
@@ -73,14 +124,6 @@ public class PlayerHealth : MonoBehaviour
 
     void SendStats()
     {
-        if (StatsChanged != null)
-            StatsChanged(hp, maxHp, shield, maxShield);
-    }
-
-    [ContextMenu("Take 3 Damage")]
-    void TestDamage()
-    {
-        if (Application.isPlaying)
-            TakeDamage(3);
+        StatsChanged?.Invoke(hp, maxHp, shield, maxShield);
     }
 }

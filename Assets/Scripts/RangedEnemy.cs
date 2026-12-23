@@ -31,17 +31,21 @@ public class RangedEnemy : MonoBehaviour
             return;
 
         Vector2 dir = (Vector2)player.transform.position - rb.position;
+        float distance = dir.magnitude;
         Vector2 move = Vector2.zero;
         if (player.isActiveAndEnabled && !charge.activeSelf)
         {
             body.flipX = dir.x < 0;
-            if (dir.magnitude > 5.5f)
+            if (distance > 5.5f)
                 move = dir.normalized;
-            else if (dir.magnitude < 3f)
+            else if (distance < 3f)
                 move = -dir.normalized;
 
-            if (dir.magnitude < 7f && Time.time >= nextShot)
+            if (distance < 7f && Time.time >= nextShot)
+            {
+                move = Vector2.zero;
                 StartCoroutine(Shoot(dir.normalized));
+            }
         }
 
         rb.linearVelocity = move * speed;

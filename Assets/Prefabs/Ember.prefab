@@ -170,5 +170,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08395eed97ed54b41a3b1f9433cf8f43, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyBullet
+  impact: {fileID: 7519166579959081765, guid: 2291c9c7d25d1ab4e8146c8a002f4595, type: 3}
   speed: 3.6
   damage: 1

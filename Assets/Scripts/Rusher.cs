@@ -10,18 +10,16 @@ public class Rusher : MonoBehaviour
     [SerializeField] Transform warning;
 
     PlayerHealth player;
-    PlayerMovement movement;
     EnemyHealth health;
     Rigidbody2D rb;
     Animator anim;
     SpriteRenderer body;
     bool attacking;
-    bool dashing;
+    float restUntil;
 
     void Awake()
     {
         player = FindAnyObjectByType<PlayerHealth>();
-        movement = player.GetComponent<PlayerMovement>();
         health = GetComponent<EnemyHealth>();
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
@@ -30,37 +28,16 @@ public class Rusher : MonoBehaviour
 
     void FixedUpdate()
     {
-        if (health.IsKnockedBack())
-        {
-            dashing = false;
+        if (attacking || health.IsKnockedBack())
             return;
-        }
 
-        if (!player.isActiveAndEnabled)
+        if (Time.time < restUntil)
         {
             rb.linearVelocity = Vector2.zero;
-            anim.SetBool("Running", false);
             return;
         }
 
         Vector2 dir = (Vector2)player.transform.position - rb.position;
-        if (dashing && dir.magnitude < 0.95f)
-        {
-            dashing = false;
-            movement.KnockBack(dir.normalized, 8f);
-            player.TakeDamage(damage);
-        }
-
-        if (dashing)
-            return;
-
-        if (attacking)
-        {
-            rb.linearVelocity = Vector2.zero;
-            anim.SetBool("Running", false);
-            return;
-        }
-
         body.flipX = dir.x < 0;
         if (dir.magnitude > 4.5f)
         {
@@ -82,16 +59,23 @@ public class Rusher : MonoBehaviour
         yield return new WaitForSeconds(windup);
         warning.gameObject.SetActive(false);
 
-        if (player.isActiveAndEnabled && !health.IsKnockedBack())
+        float end = Time.time + 0.42f;
+        anim.SetBool("Running", true);
+        while (Time.time < end && !health.IsKnockedBack())
         {
-            dashing = true;
-            anim.SetBool("Running", true);
+            Vector2 dir = (Vector2)player.transform.position - rb.position;
+            if (dir.magnitude < 0.95f)
+            {
+                player.TakeDamage(damage, dir.normalized * 8f);
+                break;
+            }
+
             rb.linearVelocity = direction * dashSpeed;
-            yield return new WaitForSeconds(0.42f);
-            dashing = false;
+            yield return new WaitForFixedUpdate();
         }
 
-        yield return new WaitForSeconds(0.8f);
+        anim.SetBool("Running", false);
+        restUntil = Time.time + 0.8f;
         attacking = false;
     }
 }

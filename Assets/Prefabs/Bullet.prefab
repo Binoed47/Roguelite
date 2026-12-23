@@ -170,6 +170,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fee63a30f6da64b419d574f30d45ed62, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bullet
+  impact: {fileID: 451234374864114255, guid: 13184233a7969834385994593ed4314b, type: 3}
   speed: 15
-  damage: 1
+  lifetime: 2
+  damage: 2
   knockback: 5
